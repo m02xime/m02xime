@@ -1,36 +1,37 @@
-# Bienvenue sur mon profil GitHub !
+# Maxime Kock-Bouabid
 
-## À propos de moi
+**Développeur full-stack · logiciels métier + IA (MCP, agents)** — Rouen · remote ou hybride
 
-Je suis un passionné de technologie spécialisé dans le développement web et la programmation. Avec un intérêt marqué pour Python et JavaScript, je me concentre sur la création de solutions performantes et élégantes pour répondre aux défis technologiques actuels.
+Je conçois des logiciels métier solides, et je leur ajoute une couche IA qui sert vraiment.
 
-## Compétences
+*Full-stack developer building business software (ERP, invoicing, cash management) with a useful AI layer: MCP servers, agents, LLM integration. Based in Rouen, France, open to remote.*
 
-- **Langages de programmation** :  
-  - Python (automatisation, science des données, apprentissage automatique)  
-  - JavaScript (front-end et back-end avec Node.js)  
-- **Frameworks et bibliothèques** :  
-  - Django, Flask (Python)  
-  - React, Next.js (JavaScript)  
-- **Outils de développement** :  
-  - Git, Docker, VS Code, Postman  
-- **Bases de données** :  
-  - SQL (PostgreSQL, MySQL), MongoDB  
+## En bref
 
-## Ce que j’aime développer
+- **5 ans sur un ERP en production** (facturation, trésorerie, paie, sécurité) : contributeur principal, plus de 2 600 commits et 90 merge requests.
+- **IA en production** : conception d'un serveur MCP multi-utilisateurs pour interroger l'ERP depuis Claude (cloisonnement par société, OAuth, journal d'audit).
+- **Méthode** : décider par écrit, livrer en petites tranches, tout prouver par des tests. Je développe au quotidien avec des agents (Claude Code, Cursor), encadrés par des règles écrites et une relecture automatique.
 
-- Applications web dynamiques et interactives.  
-- Scripts Python pour automatiser des tâches ou analyser des données.  
-- Solutions backend robustes et évolutives avec Django ou Node.js.
+## Stack
 
-## Projets récents
+| | |
+| --- | --- |
+| Langages | PHP · TypeScript / JavaScript · Python · SQL |
+| Back | Laravel · Node.js · Fastify · FastAPI · REST · MySQL · PostgreSQL |
+| Front | React · Next.js · Vue 3 · Tailwind CSS · Three.js |
+| IA | Serveurs MCP · agents et outils · RAG · API Claude · Ollama |
+| Qualité | Vitest · Playwright · PHPUnit · Docker · GitLab CI |
 
-1. **[Mon Portfolio](https://maximekb.fr/)** – Un aperçu de mes réalisations et de mes compétences.  
-2. **Automatisation avec Python** – Scripts pour la gestion de fichiers et l'extraction de données web.  
-3. **App web collaborative** – Développement d’une plateforme avec React et une API Django.
+## Projets publics
+
+- **[genea](https://github.com/m02xime/genea)** — Explorateur et éditeur d'arbres généalogiques GEDCOM, entièrement dans le navigateur, avec synchronisation optionnelle (React, TypeScript, Supabase, Vercel).
+- **[Partikul](https://github.com/m02xime/Partikul)** — Visualiseur audio-réactif : 30 algorithmes de mouvement, détection de drop, export MP4 vertical (Python, NumPy, Pygame).
+- **[DayZic](https://github.com/m02xime/DayZic)** — Playlist YouTube Music renouvelée chaque jour entre découvertes et favoris, automatisée par GitHub Actions (Python, API YouTube Data).
+
+Et sur **[maximekb.fr](https://maximekb.fr/)** : mon parcours, un chat qui répond à partir de mon CV (API Claude) et 6 démos d'IA jouables dans le navigateur.
 
 ## Contact
 
-- **Email** : [maxkb02@gmail.com](mailto:maxkb02@gmail.com)  
-- **LinkedIn** : [Maxime Kock Bouabid](https://www.linkedin.com/in/maxime-kock-bouabid/)  
 - **Portfolio** : [maximekb.fr](https://maximekb.fr/)
+- **LinkedIn** : [Maxime Kock-Bouabid](https://www.linkedin.com/in/maxime-kock-bouabid/)
+- **Email** : [maxkb02@gmail.com](mailto:maxkb02@gmail.com)
