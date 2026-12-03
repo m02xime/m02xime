@@ -24,6 +24,7 @@ Je conçois des logiciels métier solides, et je leur ajoute une couche IA qui s
 
 ## Projets publics
 
+- **[mcp-lettrage](https://github.com/m02xime/mcp-lettrage)** — Serveur MCP public de lettrage bancaire (rapprocher paiements et factures), en TypeScript sur PostgreSQL, hébergé sur Railway. Une suite d'evals compare un agent sans outil, avec la v1 et avec la v2 des outils : la v2 atteint 100 % de réussite pour un coût 2,6× plus bas par cas.
 - **[genea](https://github.com/m02xime/genea)** — Explorateur et éditeur d'arbres généalogiques GEDCOM, entièrement dans le navigateur, avec synchronisation optionnelle (React, TypeScript, Supabase, Vercel).
 - **[Partikul](https://github.com/m02xime/Partikul)** — Visualiseur audio-réactif : 30 algorithmes de mouvement, détection de drop, export MP4 vertical (Python, NumPy, Pygame).
 - **[DayZic](https://github.com/m02xime/DayZic)** — Playlist YouTube Music renouvelée chaque jour entre découvertes et favoris, automatisée par GitHub Actions (Python, API YouTube Data).
